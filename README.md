@@ -5,7 +5,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/楊久禾" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="楊久禾" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/%E4%B9%85%E7%A6%BE-%E6%A5%8A-368a61268/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="楊久禾" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
